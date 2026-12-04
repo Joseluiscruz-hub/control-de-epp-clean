@@ -48,7 +48,7 @@
 | **Problema** | La entrega de EPP en planta no dejaba registro por persona. No había forma de aplicar la vida útil, detectar abusos ni anticipar faltantes. |
 | **Solución** | Kiosko con PIN para autoservicio, consola de inventario, presupuesto y reportes, reglas de vida útil y reorden versionadas, y ARIA, un asistente de análisis con IA que tiene límites explícitos. |
 | **Piloto** | 2 meses en una planta de manufactura en México: **543 usuarios, 494 entregas, 0 diferencias contra el ERP (SAP) y ningún incidente crítico**. |
-| **Calidad** | **275 pruebas unitarias** más pruebas de Security Rules con emulador en CI, y **48 casos de evaluación de ARIA**: corrida live con Gemini **36/48 (75.0 %)**, 100 % sin identificar personas ([`evals/results/LATEST-live.md`](evals/results/LATEST-live.md)). |
+| **Calidad** | **287 pruebas unitarias** más pruebas de Security Rules con emulador en CI, y **48 casos de evaluación de ARIA**: corrida live con Gemini **36/48 (75.0 %)**, 100 % sin identificar personas ([`evals/results/LATEST-live.md`](evals/results/LATEST-live.md)). |
 
 Detalle completo en el caso de estudio: **[docs/CASE_STUDY.md](docs/CASE_STUDY.md)**.
 
@@ -95,7 +95,7 @@ flowchart TB
 ## Calidad y entrega
 
 - Unas 32,000 líneas de TypeScript.
-- CI en cada PR: lint, typecheck, 275 pruebas unitarias, eval offline de ARIA en modo estricto, reglas de Firestore con emulador y build.
+- CI en cada PR: lint, typecheck, 287 pruebas unitarias, eval offline de ARIA en modo estricto, reglas de Firestore con emulador y build.
 - Despliegue: `main` → staging → pruebas de humo → promoción manual con aprobación → producción ([docs/deployment.md](docs/deployment.md)).
 
 ## Desarrollo local
