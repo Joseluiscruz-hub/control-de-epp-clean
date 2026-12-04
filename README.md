@@ -6,13 +6,17 @@
 
 > Caso de estudio con información anonimizada. No se nombra a la empresa, a las plantas ni a las personas, y el código no incluye datos reales de colaboradores ni de aprobadores.
 
+| 543 | 494 | 0 | 0 |
+|---|---|---|---|
+| usuarios registrados | entregas registradas | diferencias vs. ERP | incidentes críticos |
+
 ![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)
 ![React](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Firestore](https://img.shields.io/badge/Firebase-Firestore-FFCA28?style=flat-square&logo=firebase&logoColor=111)
 ![Cloud Run](https://img.shields.io/badge/Google_Cloud-Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Gemini](https://img.shields.io/badge/Gemini-2.5_Flash-8E75B2?style=flat-square)
-[![CI](https://github.com/Joseluiscruz-hub/control-de-epp/actions/workflows/ci.yml/badge.svg)](https://github.com/Joseluiscruz-hub/control-de-epp/actions/workflows/ci.yml)
+[![CI](https://github.com/Joseluiscruz-hub/control-de-epp-clean/actions/workflows/ci.yml/badge.svg)](https://github.com/Joseluiscruz-hub/control-de-epp-clean/actions/workflows/ci.yml)
 
 **[Entorno de staging](docs/staging-demo.md)**
 
@@ -97,8 +101,8 @@ flowchart TB
 ## Desarrollo local
 
 ```bash
-git clone https://github.com/Joseluiscruz-hub/control-de-epp.git
-cd control-de-epp
+git clone https://github.com/Joseluiscruz-hub/control-de-epp-clean.git
+cd control-de-epp-clean
 npm install
 cp .env.example .env.local
 npm run local
