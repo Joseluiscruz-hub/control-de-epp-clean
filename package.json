@@ -30,7 +30,7 @@
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "date-fns": "^4.1.0",
-    "firebase": "^12.12.1",
+    "firebase": "^13.5.1",
     "firebase-admin": "^13.10.0",
     "lucide-react": "^0.553.0",
     "motion": "^12.23.24",
@@ -46,7 +46,7 @@
     "zustand": "^5.0.13"
   },
   "devDependencies": {
-    "@firebase/rules-unit-testing": "^5.0.1",
+    "@firebase/rules-unit-testing": "^6.0.0",
     "@tailwindcss/postcss": "4.1.11",
     "@tailwindcss/typography": "^0.5.19",
     "@types/node": "^20",
